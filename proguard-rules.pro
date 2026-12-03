@@ -1,0 +1,1 @@
+-keep class com.modokan.catalog.** { *; }
